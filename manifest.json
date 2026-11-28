@@ -1,0 +1,25 @@
+{
+  "name": "Hành trình khám phá cùng Veve",
+  "short_name": "Veve Game",
+  "description": "Game khám phá phiêu lưu cùng Veve - STTTN by Thảo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF1D6",
+  "theme_color": "#FDAFAB",
+  "icons": [
+    {
+      "src": "images/icon-192.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "images/icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
