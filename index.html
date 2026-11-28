@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hành trình khám phá cùng Veve</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-box">
+    <header class="top-bar">
+      <div class="brand">
+        <div class="brand-icon">
+          <img src="images/rabbit-bran.png" alt="Logo Veve" />
+        </div>
+        <div>
+          <span class="brand-badge">STTTN by Thảo</span>
+          <h1>Hành trình khám phá cùng Veve</h1>
+        </div>
+      </div>
+
+      <div class="status-pills">
+        <button type="button" id="soundToggleBtn" class="pill pill-sound">🔊 Âm thanh: Bật</button>
+        <span id="streakPill" class="pill pill-streak">🔥 Streak: 1 ngày</span>
+        <span id="heartsPill" class="pill pill-hearts">❤️❤️❤️</span>
+      </div>
+    </header>
+
+    <!-- MÀN HÌNH 1: NHẬP TÊN & CHỌN NHÂN VẬT -->
+    <section id="setupScreen" class="screen active">
+      <h2>Bắt đầu hành trình</h2>
+      <p class="subtitle">Nhập tên người chơi, chọn nhà thám hiểm và bước vào kho chủ đề nhé!</p>
+
+      <div class="input-group">
+        <label for="playerNameInput">Tên người chơi</label>
+        <input
+          type="text"
+          id="playerNameInput"
+          maxlength="30"
+          placeholder="Nhập tên của bạn..."
+        />
+      </div>
+
+      <div class="char-buttons">
+        <button type="button" class="char-btn" data-char="boy">
+          <img src="images/boy.png" alt="Bạn Nam" />
+          <span>Bạn Nam</span>
+        </button>
+        <button type="button" class="char-btn selected active" data-char="girl">
+          <img src="images/girl.png" alt="Bạn Nữ" />
+          <span>Bạn Nữ</span>
+        </button>
+      </div>
+
+      <button type="button" id="toTopicsBtn" class="primary-btn">Vào kho chủ đề ➜</button>
+    </section>
+
+    <!-- MÀN HÌNH 2: KHO CHỦ ĐỀ -->
+    <section id="topicScreen" class="screen">
+      <div class="screen-head">
+        <div>
+          <h2>Kho chủ đề phiêu lưu</h2>
+          <p id="welcomePlayerText" class="subtitle">Chọn một chủ đề để bắt đầu hành trình 8 vòng nhé!</p>
+        </div>
+        <button type="button" id="backToStartBtn" class="secondary-btn">← Đổi tên / Nhân vật</button>
+      </div>
+
+      <div id="topicGrid" class="topic-grid"></div>
+    </section>
+
+    <!-- MÀN HÌNH 3: MÀN CHƠI -->
+    <section id="playScreen" class="screen">
+      <div class="play-meta">
+        <span id="currentTopicTag" class="topic-pill">Chủ đề</span>
+        <span id="roundIndicator" class="round-pill">Vòng 1 / 8</span>
+        <button type="button" id="backToTopicsBtn" class="secondary-btn">Kho chủ đề</button>
+      </div>
+
+      <div id="mapStage" class="map-stage">
+        <span id="mapThemeLabel" class="map-theme-label">Bản đồ</span>
+        <div id="stepTrack" class="step-track"></div>
+        <div class="runner-lane">
+          <img id="runnerAvatar" class="runner-avatar" src="images/girl.png" alt="Nhân vật" />
+          <span class="finish-flag">🏁</span>
+        </div>
+      </div>
+
+      <div class="question-card">
+        <p id="questionText" class="question-text">Câu hỏi</p>
+        <div id="optionsGrid" class="options-grid"></div>
+        <div id="feedbackBar" class="feedback-bar"></div>
+        <div class="play-actions">
+          <button type="button" id="nextBtn" class="primary-btn" style="display: none;">Vòng tiếp theo ➜</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÀN HÌNH 4: KẾT QUẢ & GIẤY KHEN -->
+    <section id="resultScreen" class="screen">
+      <div class="result-card">
+        <h2 id="resultTitle">Chúc mừng!</h2>
+        <p id="resultDesc">Bạn đã hoàn thành hành trình.</p>
+
+        <div id="certWrapper" class="cert-wrapper">
+          <img src="images/giay-khen.png" alt="Giấy khen" />
+          <div id="certMainName" class="cert-main-name">Ve</div>
+          <div id="certCompletedTopic" class="cert-completed-topic">Chủ đề</div>
+          <div class="cert-bottom-sign">
+            <span id="certSmallName" class="cert-small-name">Ve</span>
+          </div>
+        </div>
+
+        <div class="result-buttons">
+          <button type="button" id="playAgainBtn" class="primary-btn">Chơi lại (bốc 8 câu mới)</button>
+          <button type="button" id="chooseOtherTopicBtn" class="secondary-btn">Chọn chủ đề khác</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
