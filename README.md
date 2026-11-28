@@ -1,2 +1,2 @@
-# game-stttn-by-Th-o
+# game-stttn-by-Th-a-o
 Game khám phá 
